@@ -2,7 +2,7 @@
 
 One centered card that switches between **Sign in** and **Create account**, with inline validation and a loading state. A rebuild of an early practice project that used a checkbox hack and five separate forms.
 
-**Live demo:** TODO add link
+**Live demo:** https://m-ali-raza.github.io/Login-Form.github.io/
 
 <!-- TODO: add a screenshot, e.g. docs/screenshot.png -->
 
@@ -24,7 +24,7 @@ HTML5, CSS3, vanilla JavaScript. No dependencies.
 ## Run it
 
 ```bash
-git clone TODO-your-repo-url
+git clone https://github.com/M-Ali-Raza/Login-Form.github.io
 cd sign-in-form
 npx serve .     # or just open index.html
 ```
